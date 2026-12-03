@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bai01/Bai01.csproj" />
+  <Project Path="Bai02/Bai02.csproj" Id="20a18631-de79-41c0-a88a-987ba7e6ed66" />
+  <Project Path="Bai03/Bai03.csproj" Id="125cebc8-f7fc-438a-91a8-d988f04f8c08" />
+  <Project Path="Bai_lam_quen/Bai_lam_quen.csproj" />
+</Solution>
